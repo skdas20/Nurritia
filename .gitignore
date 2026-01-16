@@ -1,0 +1,18 @@
+# Kiro configuration with sensitive data
+.kiro/mcp.json
+
+# Temporary Figma files
+figma-complete.json
+frame-structure.txt
+product-images.json
+rectangles-layout.txt
+
+# VS Code settings
+.vscode/
+
+# Node modules (if any)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
